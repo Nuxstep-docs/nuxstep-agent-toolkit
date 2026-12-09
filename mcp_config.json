@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "nuxstep": {
+      "serverUrl": "https://mcp-ai.nuxstep.com/mcp",
+      "oauth": {
+        "clientId": "SliNylZ40HVVUqJbB10kWCwTcxqZrHyk"
+      }
+    }
+  }
+}
